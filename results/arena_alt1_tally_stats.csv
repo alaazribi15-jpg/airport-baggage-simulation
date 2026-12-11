@@ -1,0 +1,20 @@
+Name,Type,Source,Average Of Replication Averages,Observed=Requested ,Half-Width,StDev Of Replication Averages,Minimum Replication Average,Maximum Replication Average,Overall Min Value,Overall Max Value,Avg Observations Per Replication
+Flagged Bag,NVA Time,Entity,0,0,2e+20,0,0,0,0,0,1
+Flagged Bag,Other Time,Entity,0,0,2e+20,0,0,0,0,0,1
+Flagged Bag,Total Time,Entity,51.6983,0,2e+20,0,51.6983,51.6983,51.6983,51.6983,1
+Flagged Bag,Transfer Time,Entity,0,0,2e+20,0,0,0,0,0,1
+Flagged Bag,VA Time,Entity,170.4009,0,2e+20,0,170.4009,170.4009,170.4009,170.4009,1
+Flagged Bag,Wait Time,Entity,227.2145,0,2e+20,0,227.2145,227.2145,227.2145,227.2145,1
+Loading Preparation.Queue,Waiting Time,Queue,0,1,0,0,0,0,0,0,5.4
+Manual Inspection.Queue,Waiting Time,Queue,0.3478,1,0.1845,0.5768,0,2.2435,0,10.6186,11.7
+Reconciliation.Queue,Waiting Time,Queue,12.9555,1,0.4536,1.4184,10.9265,17.358,0,44.998,81
+Security Screening.Queue,Waiting Time,Queue,0.3615,1,0.0605,0.189,0.0793,0.8722,0,6.3083,99.85
+Standard Bag,NVA Time,Entity,0,0,0,0,0,0,0,0,2.0571
+Standard Bag,Other Time,Entity,0,0,0,0,0,0,0,0,2.0571
+Standard Bag,Total Time,Entity,11.9614,0,0.4698,1.3677,9.1707,15.4577,9.1707,20.353,2.0571
+Standard Bag,Transfer Time,Entity,0,0,0,0,0,0,0,0,2.0571
+Standard Bag,VA Time,Entity,11.4545,0,0.4346,1.2653,8.9225,14.1098,8.1326,16.7696,2.0571
+Standard Bag,Wait Time,Entity,0.5069,0,0.2751,0.8009,0,2.8077,0,7.7935,2.0571
+Zone A Sorting.Queue,Waiting Time,Queue,2.234,1,0.5116,1.5996,0.403,7.773,0,22.9342,37.75
+Zone B.Queue,Waiting Time,Queue,0.842,1,0.2471,0.7727,0,3.987,0,11.0674,22.675
+Zone C Sorting.Queue,Waiting Time,Queue,5.7518,1,1.5257,4.7706,0.7584,23.7194,0,45.8269,32.325

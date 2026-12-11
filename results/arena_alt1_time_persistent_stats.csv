@@ -1,0 +1,33 @@
+Name,Type,Source,Average Of Replication Averages,Half-Width,StDev Of Replication Averages,Min Replication Average,Max Replication Average,Overall Min Value,Overall Max Value
+Aircraft Loading.Queue,Number Waiting,Queue,0,0,0,0,0,0,0
+Flagged Bag,WIP,Entity,0.1455,0.0885,0.2766,0,1.1487,0,2
+Handler,Instantaneous Utilization,Resource,0.03,0.0019,0.0059,0.0185,0.0409,0,0.3333
+Handler,Number Busy,Resource,0.0901,0.0057,0.0178,0.0554,0.1228,0,1
+Handler,Number Scheduled,Resource,3,0,0,3,3,3,3
+Inspector,Instantaneous Utilization,Resource,0.274,0.0283,0.0884,0.0962,0.4768,0,1
+Inspector,Number Busy,Resource,0.5481,0.0566,0.1769,0.1924,0.9537,0,2
+Inspector,Number Scheduled,Resource,2,0,0,2,2,2,2
+Loading Batch.Queue,Number Waiting,Queue,2.0884,0.1146,0.3585,0.952,2.6377,0,6
+Loading Preparation.Queue,Number Waiting,Queue,0,0,0,0,0,0,0
+Loading Team,Instantaneous Utilization,Resource,0,0,0,0,0,0,0
+Loading Team,Number Busy,Resource,0,0,0,0,0,0,0
+Loading Team,Number Scheduled,Resource,2,0,0,2,2,2,2
+Manual Inspection.Queue,Number Waiting,Queue,0.0304,0.0182,0.057,0,0.2526,0,4
+Reconciliation.Queue,Number Waiting,Queue,6.4575,0.1086,0.3394,5.8401,7.4976,0,15
+Scanner,Instantaneous Utilization,Resource,0.5562,0.018,0.0563,0.4474,0.7241,0,1
+Scanner,Number Busy,Resource,1.6686,0.054,0.1689,1.3422,2.1722,0,3
+Scanner,Number Scheduled,Resource,3,0,0,3,3,3,3
+Security Screening.Queue,Number Waiting,Queue,0.2142,0.0391,0.1223,0.0429,0.5158,0,6
+Standard Bag,WIP,Entity,51.4408,1.0548,3.2982,45.4326,58.6711,0,106
+Zone A Sorting.Queue,Number Waiting,Queue,0.5276,0.1399,0.4375,0.0661,1.9358,0,7
+Zone A Worker,Instantaneous Utilization,Resource,0.6417,0.0335,0.1049,0.4312,0.8227,0,1
+Zone A Worker,Number Busy,Resource,1.2835,0.0671,0.2098,0.8623,1.6454,0,2
+Zone A Worker,Number Scheduled,Resource,2,0,0,2,2,2,2
+Zone B Worker,Instantaneous Utilization,Resource,0.4471,0.0302,0.0943,0.261,0.6416,0,1
+Zone B Worker,Number Busy,Resource,0.8942,0.0603,0.1886,0.5219,1.2831,0,2
+Zone B Worker,Number Scheduled,Resource,2,0,0,2,2,2,2
+Zone B.Queue,Number Waiting,Queue,0.123,0.038,0.1187,0,0.5469,0,4
+Zone C Sorting.Queue,Number Waiting,Queue,1.2305,0.3665,1.146,0.0944,5.1759,0,11
+Zone C Worker,Instantaneous Utilization,Resource,0.7847,0.0312,0.0977,0.5436,0.9353,0,1
+Zone C Worker,Number Busy,Resource,1.5695,0.0625,0.1953,1.0871,1.8706,0,2
+Zone C Worker,Number Scheduled,Resource,2,0,0,2,2,2,2

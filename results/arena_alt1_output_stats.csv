@@ -1,0 +1,20 @@
+Name,Type,Source,Average Across Replications,Half-Width,Overall StDev Across Replications,Min Replication Value,Max Replication Value
+System.NumberOut,Number Out,System,1.825,0.3465,1.0834,0,4
+Flagged Bag.NumberIn,Number In,Entity,0.425,0.2034,0.636,0,2
+Flagged Bag.NumberOut,Number Out,Entity,0.025,0.0506,0.1581,0,1
+Handler.NumberSeized,Total Number Seized,Resource,5.4,0.1587,0.4961,5,6
+Handler.ScheduledUtilization,Scheduled Utilization,Resource,0.03,0.0019,0.0059,0.0185,0.0409
+Inspector.NumberSeized,Total Number Seized,Resource,11.7,1.1479,3.5892,4,20
+Inspector.ScheduledUtilization,Scheduled Utilization,Resource,0.274,0.0283,0.0884,0.0962,0.4768
+Loading Team.NumberSeized,Total Number Seized,Resource,0,0,0,0,0
+Loading Team.ScheduledUtilization,Scheduled Utilization,Resource,0,0,0,0,0
+Scanner.NumberSeized,Total Number Seized,Resource,99.85,0.3515,1.099,97,102
+Scanner.ScheduledUtilization,Scheduled Utilization,Resource,0.5562,0.018,0.0563,0.4474,0.7241
+Standard Bag.NumberIn,Number In,Entity,105.4,0.1587,0.4961,105,106
+Standard Bag.NumberOut,Number Out,Entity,2.6,0.8805,2.7531,0,18
+Zone A Worker.NumberSeized,Total Number Seized,Resource,37.75,1.5563,4.8662,29,49
+Zone A Worker.ScheduledUtilization,Scheduled Utilization,Resource,0.6417,0.0335,0.1049,0.4312,0.8227
+Zone B Worker.NumberSeized,Total Number Seized,Resource,22.675,1.3595,4.251,16,32
+Zone B Worker.ScheduledUtilization,Scheduled Utilization,Resource,0.4471,0.0302,0.0943,0.261,0.6416
+Zone C Worker.NumberSeized,Total Number Seized,Resource,32.325,1.2084,3.7784,23,41
+Zone C Worker.ScheduledUtilization,Scheduled Utilization,Resource,0.7847,0.0312,0.0977,0.5436,0.9353
